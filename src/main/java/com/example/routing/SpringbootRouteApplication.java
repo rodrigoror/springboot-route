@@ -1,4 +1,4 @@
-package com.example.route;
+package com.example.routing;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
